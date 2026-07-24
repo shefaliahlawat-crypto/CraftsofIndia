@@ -1,0 +1,6 @@
+{
+  "name": "KalaKriti - Indian Handicrafts & Heritage Explorer",
+  "description": "Discover India's rich craft heritage with interactive state maps, step-by-step creation guides, traditional tools, fun facts, gamified quizzes, progress badges, and an artisan-enthusiast community forum.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

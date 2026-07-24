@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --color-natural-bg: #FDFBF7;
+  --color-natural-surface: #F9F6F2;
+  --color-natural-clay: #E6D5C3;
+  --color-natural-text: #433E37;
+  --color-natural-muted: #8B7E6E;
+  --color-terracotta: #CC5A3F;
+  --color-turmeric: #E9B44C;
+  --color-indigo-accent: #2B3A67;
+  --color-leaf: #5A7D61;
+}
+
+body {
+  margin: 0;
+  background-color: #FDFBF7;
+  color: #433E37;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Theme accent helper classes */
+.clay-bg { background-color: #E6D5C3; }
+.indigo-accent { background-color: #2B3A67; }
+.turmeric-accent { background-color: #E9B44C; }
+.terracotta-accent { background-color: #CC5A3F; }
+.leaf-accent { background-color: #5A7D61; }
+
+/* Custom scrollbars for craft cards and modals */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FDFBF7;
+}
+::-webkit-scrollbar-thumb {
+  background: #E6D5C3;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #CC5A3F;
+}
